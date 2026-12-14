@@ -15,6 +15,7 @@ module FurnitureSpecBuilder
   BOM_DICT = 'furniture_bom'.freeze
 
   MATERIAL_CATALOG = {
+    # <raspil-decors-start>
     'egger_w908_18'  => { 'name' => 'Egger W908 ST2 White Basic 18mm',         'rgb' => [246, 247, 248], 'thickness' => '18mm', 'std_sizes' => '2800mm x 2070mm', 'grained' => false },
     'egger_w1000_18' => { 'name' => 'Egger W1000 ST9 White Premium 18mm',      'rgb' => [250, 249, 246], 'thickness' => '18mm', 'std_sizes' => '2800mm x 2070mm', 'grained' => false },
     'egger_u708_18'  => { 'name' => 'Egger U708 ST9 Light Grey 18mm',          'rgb' => [215, 215, 210], 'thickness' => '18mm', 'std_sizes' => '2800mm x 2070mm', 'grained' => false },
@@ -36,6 +37,7 @@ module FurnitureSpecBuilder
     'egger_h3303_18' => { 'name' => 'Egger H3303 ST10 Oak Hamilton 18mm',      'rgb' => [185, 142, 92],  'thickness' => '18mm', 'std_sizes' => '2800mm x 2070mm', 'grained' => true },
     'egger_h3730_18' => { 'name' => 'Egger H3730 ST10 Oak Hickory 18mm',       'rgb' => [194, 155, 108], 'thickness' => '18mm', 'std_sizes' => '2800mm x 2070mm', 'grained' => true },
     'egger_h3331_18' => { 'name' => 'Egger H3331 ST10 Oak Nebraska 18mm',      'rgb' => [173, 132, 87],  'thickness' => '18mm', 'std_sizes' => '2800mm x 2070mm', 'grained' => true },
+    # <raspil-decors-end>
     'hdf_white_4'    => { 'name' => 'HDF 4mm White Cream',                     'rgb' => [234, 224, 208], 'thickness' => '4mm',  'std_sizes' => '2800mm x 2070mm', 'grained' => false }
   }.freeze
 

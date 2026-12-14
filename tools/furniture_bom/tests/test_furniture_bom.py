@@ -30,7 +30,8 @@ TV_AUDIT = (
     / "audit.json"
 )
 SKILL_DIR = ROOT / ".agents" / "skills" / "furniture-sketchup-bom"
-OCL_RBZ = ROOT / "tools" / "extensions" / "ladb_opencutlist-7.1.0.rbz"
+_OCL_CANDIDATES = sorted((ROOT / "tools" / "extensions").glob("ladb_opencutlist-*.rbz"))
+OCL_RBZ = _OCL_CANDIDATES[-1] if _OCL_CANDIDATES else (ROOT / "tools" / "extensions" / "ladb_opencutlist-missing.rbz")
 
 
 def test_tv_stand_3d_geometry_zero_collisions_and_exact_clearances() -> None:
@@ -225,8 +226,8 @@ def test_furniture_wizard_skill_and_python_ruby_catalog_parity() -> None:
     ocl_conv = (SKILL_DIR / "references" / "opencutlist-conventions.md").read_text(encoding="utf-8")
     assert "su_dynamiccomponents" in ocl_conv
 
-    # Verify all 21 Egger decors + HDF exist in BOTH catalog.py AND furniture_spec_builder.rb
-    assert len(SHEET_MATERIALS) == 22
+    # Verify all PROraspil.by Egger decors + HDF exist in BOTH catalog.py AND furniture_spec_builder.rb
+    assert len(SHEET_MATERIALS) >= 22
     rb_text = (ROOT / "tools" / "furniture_bom" / "sketchup_ruby" / "furniture_spec_builder.rb").read_text(
         encoding="utf-8"
     )
@@ -263,9 +264,79 @@ def test_portable_kit_assets_and_no_hardcoded_machine_paths() -> None:
     assert (ROOT / "README_SETUP.md").exists()
     assert (ROOT / ".gitignore").exists()
     assert (ROOT / ".gitattributes").exists()
+    assert (ROOT / ".github" / "workflows" / "ci.yml").exists()
+    assert (ROOT / ".github" / "workflows" / "upstream-sync.yml").exists()
+    assert (ROOT / "tools" / "upstreams.json").exists()
     assert (ROOT / "tools" / "setup_new_pc.ps1").exists()
+    assert (ROOT / "tools" / "sync_all.ps1").exists()
+    assert (ROOT / "tools" / "register_sync_task.ps1").exists()
     assert (ROOT / "tools" / "pack_portable_kit.ps1").exists()
     assert "$UpdateAdai" in (ROOT / "tools" / "setup_new_pc.ps1").read_text(encoding="utf-8")
+
+
+def test_raspil_catalog_sync_updates_python_and_ruby_cleanly(tmp_path: Path) -> None:
+    from tools.furniture_bom.sync_upstreams import apply_raspil_catalog_sync
+
+    py_copy = tmp_path / "catalog.py"
+    rb_copy = tmp_path / "furniture_spec_builder.rb"
+    py_copy.write_text((ROOT / "tools" / "furniture_bom" / "catalog.py").read_text(encoding="utf-8"), encoding="utf-8")
+    rb_copy.write_text(
+        (ROOT / "tools" / "furniture_bom" / "sketchup_ruby" / "furniture_spec_builder.rb").read_text(encoding="utf-8"),
+        encoding="utf-8",
+    )
+
+    synthetic_ts = """
+export const TARIFFS = {
+  cut18: 1.05,
+  curvedCut18: 1.5,
+  edge1x22: 4.1,
+  edge2x22: 6.0,
+  edge2x42: 12.0,
+  rounding: 10.0,
+  gluing: 8.5,
+  grooveDvp: 1.2,
+  hingeHole35: 1.0,
+} as const;
+
+export const EGGER_DECORS = [
+  {
+    id: "w908-st2",
+    code: "W908 ST2",
+    name: "Белый базовый",
+    pricePerM2: 26.5,
+    saleMode: "strips",
+    sheetLengthMm: 2800,
+    sheetWidthMm: 2070,
+    hasGrain: false,
+    swatchPrimary: "#F6F7F8",
+    swatchSecondary: "#E7ECEF",
+  },
+  {
+    id: "h9999-st10",
+    code: "H9999 ST10",
+    name: "Дуб Тестовый",
+    pricePerM2: 39.0,
+    saleMode: "strips",
+    sheetLengthMm: 2800,
+    sheetWidthMm: 2070,
+    hasGrain: true,
+    swatchPrimary: "#AA8866",
+    swatchSecondary: "#886644",
+  },
+];
+"""
+    changes = apply_raspil_catalog_sync(synthetic_ts, catalog_py_path=py_copy, builder_rb_path=rb_copy, dry_run=False)
+    assert any("cut18" in c for c in changes)
+    assert any("egger_w908_18" in c for c in changes)
+    assert any("egger_h9999_18" in c for c in changes)
+
+    py_out = py_copy.read_text(encoding="utf-8")
+    rb_out = rb_copy.read_text(encoding="utf-8")
+    assert '"egger_w908_18": _egger("egger_w908_18", "W908 ST2", "Белый базовый", 26.50,' in py_out
+    assert '"egger_h9999_18": _egger("egger_h9999_18", "H9999 ST10", "Дуб Тестовый", 39.00, True,' in py_out
+    assert "'egger_h9999_18' => { 'name' => 'Egger H9999 ST10 18mm', 'rgb' => [170, 136, 102]" in rb_out
+    assert "'hdf_white_4'" in rb_out
+
 
     ocl_ps1 = (ROOT / "tools" / "extensions" / "install_opencutlist.ps1").read_text(encoding="utf-8")
     assert "$AllowMissingProfile" in ocl_ps1

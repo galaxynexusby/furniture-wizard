@@ -33,7 +33,6 @@ $requiredPaths = @(
   '.agents\skills\furniture-wizard\SKILL.md',
   '.agents\skills\furniture-sketchup-bom\SKILL.md',
   'tools\furniture_bom\generate_production_pack.py',
-  'tools\extensions\ladb_opencutlist-7.1.0.rbz',
   'tools\extensions\install_opencutlist.ps1',
   'tools\setup_new_pc.ps1',
   'tv_stand_sketch\model_spec.json',
@@ -48,6 +47,11 @@ foreach ($rel in $requiredPaths) {
     throw "Required workspace file missing: $full"
   }
 }
+$oclRbzFiles = @(Get-ChildItem -LiteralPath (Join-Path $WorkspaceRoot 'tools\extensions') -Filter 'ladb_opencutlist-*.rbz' -File -ErrorAction SilentlyContinue)
+if ($oclRbzFiles.Count -eq 0) {
+  throw "Required OpenCutList .rbz missing under tools\extensions\"
+}
+$oclRelEntry = 'SketchUp/tools/extensions/' + $oclRbzFiles[0].Name
 
 if (-not (Test-Path -LiteralPath (Join-Path $PluginSource 'plugin.json'))) {
   throw "adai-sketchup plugin not found at: $PluginSource"
@@ -142,7 +146,7 @@ try {
       'SketchUp/.agents/skills/furniture-sketchup-bom/SKILL.md',
       'SketchUp/.agents/skills/furniture-sketchup-bom/references/opencutlist-conventions.md',
       'SketchUp/tools/furniture_bom/catalog.py',
-      'SketchUp/tools/extensions/ladb_opencutlist-7.1.0.rbz',
+      $oclRelEntry,
       'SketchUp/tv_stand_sketch/model_spec.json'
     )
     foreach ($reqEntry in $mustExist) {

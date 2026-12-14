@@ -43,6 +43,7 @@ class SheetMaterialSpec:
 
 
 TARIFFS: Dict[str, float] = {
+    # <raspil-tariffs-start>
     "cut18": 0.90,
     "curved_cut18": 1.50,
     "edge_04_22": 3.80,
@@ -53,15 +54,18 @@ TARIFFS: Dict[str, float] = {
     "groove_dvp": 1.20,
     "hinge_hole_35": 1.00,
     "rounding": 10.00,
+    # <raspil-tariffs-end>
     "hdf_cut": 0.90,
 }
 
 EDGE_SPECS: Dict[EdgeCode, EdgeSpec] = {
+    # <raspil-edges-start>
     "none": EdgeSpec("none", "Без кромки", "", 0.0, 0, 0.0, "", (200, 200, 200), "none"),
     "0.4/22": EdgeSpec("0.4/22", "ПВХ 0.4/22", "0.4мм", 0.4, 22, 3.80, "ПВХ 0.4/22", (150, 118, 86), "1/22"),
     "1/22": EdgeSpec("1/22", "ПВХ/ABS 1/22", "1мм", 1.0, 22, 3.80, "ПВХ 1/22", (162, 126, 90), "1/22"),
     "2/22": EdgeSpec("2/22", "ПВХ/ABS 2/22", "2мм", 2.0, 22, 6.00, "ПВХ 2/22", (140, 102, 68), "2/22"),
     "2/42": EdgeSpec("2/42", "ПВХ/ABS 2/42 (36 мм)", "2/42мм", 2.0, 42, 12.00, "ПВХ 2/42", (122, 86, 54), "2/42"),
+    # <raspil-edges-end>
 }
 
 
@@ -98,7 +102,7 @@ def _egger(
 
 
 SHEET_MATERIALS: Dict[str, SheetMaterialSpec] = {
-    # Full PROraspil.by Egger 18 mm lineup (21 decors)
+    # <raspil-decors-start>
     "egger_w908_18": _egger("egger_w908_18", "W908 ST2", "Белый базовый", 25.00, False, "#F6F7F8", "#E7ECEF"),
     "egger_w1000_18": _egger("egger_w1000_18", "W1000 ST9", "Белый премиум", 30.00, False, "#FAF9F6", "#EDEBE6"),
     "egger_u708_18": _egger("egger_u708_18", "U708 ST9", "Светло-серый", 30.00, False, "#D7D7D2", "#C5C5BF"),
@@ -120,6 +124,7 @@ SHEET_MATERIALS: Dict[str, SheetMaterialSpec] = {
     "egger_h3303_18": _egger("egger_h3303_18", "H3303 ST10", "Дуб Гамильтон натуральный", 37.50, True, "#B98E5C", "#966E41"),
     "egger_h3730_18": _egger("egger_h3730_18", "H3730 ST10", "Дуб Гикори натуральный", 37.50, True, "#C29B6C", "#A17C4F"),
     "egger_h3331_18": _egger("egger_h3331_18", "H3331 ST10", "Дуб Небраска натуральный", 37.50, True, "#AD8457", "#8B663D"),
+    # <raspil-decors-end>
     # HDF back / drawer bottom stock
     "hdf_white_4": SheetMaterialSpec(
         id="hdf_white_4",

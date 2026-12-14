@@ -1,0 +1,27 @@
+{
+  "opencutlist": {
+    "repo": "lairdubois/lairdubois-opencutlist-sketchup-extension",
+    "current_tag": "v7.1.0",
+    "rbz_filename": "ladb_opencutlist-7.1.0.rbz"
+  },
+  "raspil_by": {
+    "repo": "galaxynexusby/raspil-by",
+    "branch": "main",
+    "files": {
+      "src/lib/catalog.ts": "419175d340c1180c7667795e3c203a35e60763f3"
+    }
+  },
+  "dowelcraft": {
+    "repo": "shoman4eg/dowelcraft",
+    "branch": "main",
+    "files": {
+      "docs/formats/raskroy-xml.md": "f91af465a3e63df8dab4ceb01f2bdf1c3df86171",
+      "crates/dowel/src/raskroy.rs": "b3948d86544012eb08b4d103156c772bd7952afd"
+    }
+  },
+  "adai_sketchup": {
+    "repo": "galaxynexusby/adai-sketchup-skill-mcp",
+    "upstream_repo": "laowang-wy/adai-sketchup-skill-mcp",
+    "branch": "main"
+  }
+}

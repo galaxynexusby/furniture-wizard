@@ -192,7 +192,7 @@ if (-not $SkipPip) {
 
 # 3. Install OpenCutList extension
 if (-not $SkipOpenCutList) {
-  Write-Step 'Installing OpenCutList 7.1.0 into SketchUp Plugins'
+  Write-Step 'Installing OpenCutList into SketchUp Plugins'
   $oclScript = Join-Path $WorkspaceDir 'tools\extensions\install_opencutlist.ps1'
   if (-not (Test-Path -LiteralPath $oclScript)) {
     throw "Missing OpenCutList installer: $oclScript"

@@ -71,3 +71,27 @@ python -m pytest -v
 ```powershell
 powershell -ExecutionPolicy Bypass -File ".\tools\setup_new_pc.ps1" -UpdateAdai
 ```
+
+---
+
+## Автоматическое отслеживание апстримов (PR на GitHub + локальная синхронизация)
+
+1. **На GitHub (ежедневно в 06:00 UTC + кнопка *Run workflow*, режим безопасных Pull Request):**
+   - `galaxynexusby/furniture-wizard` ([.github/workflows/upstream-sync.yml](.github/workflows/upstream-sync.yml)):
+     - проверяет новые релизы `.rbz` в `lairdubois/lairdubois-opencutlist-sketchup-extension`;
+     - проверяет обновления спецификации `docs/formats/raskroy-xml.md` и `crates/dowel/src/raskroy.rs` в `shoman4eg/dowelcraft`;
+     - синхронизирует тарифы и декоры Egger из `galaxynexusby/raspil-by` (если в Secrets репозитория добавлен `RASPIL_BY_TOKEN`) в `catalog.py` и `furniture_spec_builder.rb`;
+     - прогоняет `pytest` и открывает **Pull Request** `chore/upstream-sync` в `main`.
+   - `galaxynexusby/adai-sketchup-skill-mcp` (`.github/workflows/upstream-sync.yml`):
+     - подтягивает коммиты автора `laowang-wy/adai-sketchup-skill-mcp`, вливает поверх Antigravity-адаптации и открывает **PR** (или **Issue** при конфликте слияния).
+
+2. **Локально на компьютере (`sync_all.ps1`):**
+   ```powershell
+   # Подтянуть main из обоих репо + проверить апстримы и открытые PR + прогнать pytest
+   powershell -ExecutionPolicy Bypass -File ".\tools\sync_all.ps1" -CheckUpstreams
+   ```
+   При желании можно включить ежедневную автосинхронизацию в Планировщике задач Windows:
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File ".\tools\register_sync_task.ps1"
+   ```
+
