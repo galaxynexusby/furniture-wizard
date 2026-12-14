@@ -1,0 +1,23 @@
+* text=auto
+*.py text eol=lf
+*.rb text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.txt text eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Preserve exact encoding & CRLF for BAZIS XML / OpenCutList CSV exports
+*.xml -text
+*.csv -text
+
+# Binary assets
+*.rbz binary
+*.xlsx binary
+*.skp binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.pdf binary

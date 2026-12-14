@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2920 2280" width="100%" style="max-width:1100px;height:auto;background:#FAFAF8;border:1px solid #D6D3CD;border-radius:8px;">
+<text x="60" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#18181B">Лист 1: W1000 ST9 Белый премиум (18 мм)</text>
+<text x="60" y="98" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#52525B">Формат 2800×2070 мм | Опиловка 10 мм | Пропил 4 мм | Занято по ширине: 544 мм | Рез: 13.48 м.п. | Без направления текстуры (поворот 90° разрешён)</text>
+<g transform="translate(60,130)">
+<rect x="0" y="0" width="2800" height="2070" fill="#E4E4E7" stroke="#3F3F46" stroke-width="6" />
+<rect x="0" y="0" width="2800" height="544.0" fill="#D6D3CD" opacity="0.7" />
+<rect x="10.0" y="10.0" width="2780.0" height="2050.0" fill="none" stroke="#71717A" stroke-width="3" stroke-dasharray="18,12" />
+<line x1="0" y1="544.0" x2="2800" y2="544.0" stroke="#16A34A" stroke-width="6" stroke-dasharray="22,12" />
+<text x="1400.0" y="1307.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" fill="#15803D">Свободный остаток листа: 2800 × 1526 мм</text>
+<line x1="10.0" y1="534.0" x2="2790.0" y2="534.0" stroke="#64748B" stroke-width="3" stroke-dasharray="10,10" />
+<rect x="10.0" y="10.0" width="356.0" height="524.0" fill="#FFFFFF" stroke="#2A2622" stroke-width="4" />
+<line x1="16.0" y1="19.0" x2="360.0" y2="19.0" stroke="#D97706" stroke-width="11.0" />
+<line x1="16.0" y1="525.0" x2="360.0" y2="525.0" stroke="#D97706" stroke-width="11.0" />
+<line x1="19.0" y1="16.0" x2="19.0" y2="528.0" stroke="#D97706" stroke-width="11.0" />
+<line x1="357.0" y1="16.0" x2="357.0" y2="528.0" stroke="#D97706" stroke-width="11.0" />
+<text x="188.0" y="260.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#1F1C18">F01.1</text>
+<text x="188.0" y="302.4" text-anchor="middle" font-family="Consolas, monospace" font-size="32" fill="#4A443C">356×524 ↻</text>
+<rect x="370.0" y="10.0" width="356.0" height="524.0" fill="#FFFFFF" stroke="#2A2622" stroke-width="4" />
+<line x1="376.0" y1="19.0" x2="720.0" y2="19.0" stroke="#D97706" stroke-width="11.0" />
+<line x1="376.0" y1="525.0" x2="720.0" y2="525.0" stroke="#D97706" stroke-width="11.0" />
+<line x1="379.0" y1="16.0" x2="379.0" y2="528.0" stroke="#D97706" stroke-width="11.0" />
+<line x1="717.0" y1="16.0" x2="717.0" y2="528.0" stroke="#D97706" stroke-width="11.0" />
+<text x="548.0" y="260.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#1F1C18">F01.2</text>
+<text x="548.0" y="302.4" text-anchor="middle" font-family="Consolas, monospace" font-size="32" fill="#4A443C">356×524 ↻</text>
+<rect x="730.0" y="10.0" width="194.0" height="461.0" fill="#FFFFFF" stroke="#2A2622" stroke-width="4" />
+<line x1="739.0" y1="16.0" x2="739.0" y2="465.0" stroke="#2563EB" stroke-width="7.0" />
+<text x="827.0" y="229.7" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700" fill="#1F1C18">D02.1</text>
+<text x="827.0" y="269.7" text-anchor="middle" font-family="Consolas, monospace" font-size="31" fill="#4A443C">194×461 ↻</text>
+<rect x="928.0" y="10.0" width="194.0" height="461.0" fill="#FFFFFF" stroke="#2A2622" stroke-width="4" />
+<line x1="937.0" y1="16.0" x2="937.0" y2="465.0" stroke="#2563EB" stroke-width="7.0" />
+<text x="1025.0" y="229.7" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700" fill="#1F1C18">D02.2</text>
+<text x="1025.0" y="269.7" text-anchor="middle" font-family="Consolas, monospace" font-size="31" fill="#4A443C">194×461 ↻</text>
+<rect x="1126.0" y="10.0" width="194.0" height="461.0" fill="#FFFFFF" stroke="#2A2622" stroke-width="4" />
+<line x1="1135.0" y1="16.0" x2="1135.0" y2="465.0" stroke="#2563EB" stroke-width="7.0" />
+<text x="1223.0" y="229.7" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700" fill="#1F1C18">D02.3</text>
+<text x="1223.0" y="269.7" text-anchor="middle" font-family="Consolas, monospace" font-size="31" fill="#4A443C">194×461 ↻</text>
+<rect x="1324.0" y="10.0" width="194.0" height="461.0" fill="#FFFFFF" stroke="#2A2622" stroke-width="4" />
+<line x1="1333.0" y1="16.0" x2="1333.0" y2="465.0" stroke="#2563EB" stroke-width="7.0" />
+<text x="1421.0" y="229.7" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700" fill="#1F1C18">D02.4</text>
+<text x="1421.0" y="269.7" text-anchor="middle" font-family="Consolas, monospace" font-size="31" fill="#4A443C">194×461 ↻</text>
+<rect x="1522.0" y="10.0" width="194.0" height="350.0" fill="#FFFFFF" stroke="#2A2622" stroke-width="4" />
+<line x1="1531.0" y1="16.0" x2="1531.0" y2="354.0" stroke="#2563EB" stroke-width="7.0" />
+<text x="1619.0" y="174.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700" fill="#1F1C18">D01.1</text>
+<text x="1619.0" y="214.2" text-anchor="middle" font-family="Consolas, monospace" font-size="31" fill="#4A443C">194×350 ↻</text>
+<rect x="1720.0" y="10.0" width="194.0" height="350.0" fill="#FFFFFF" stroke="#2A2622" stroke-width="4" />
+<line x1="1729.0" y1="16.0" x2="1729.0" y2="354.0" stroke="#2563EB" stroke-width="7.0" />
+<text x="1817.0" y="174.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700" fill="#1F1C18">D01.2</text>
+<text x="1817.0" y="214.2" text-anchor="middle" font-family="Consolas, monospace" font-size="31" fill="#4A443C">194×350 ↻</text>
+<rect x="1918.0" y="10.0" width="194.0" height="350.0" fill="#FFFFFF" stroke="#2A2622" stroke-width="4" />
+<line x1="1927.0" y1="16.0" x2="1927.0" y2="354.0" stroke="#2563EB" stroke-width="7.0" />
+<text x="2015.0" y="174.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700" fill="#1F1C18">D01.3</text>
+<text x="2015.0" y="214.2" text-anchor="middle" font-family="Consolas, monospace" font-size="31" fill="#4A443C">194×350 ↻</text>
+<rect x="2116.0" y="10.0" width="194.0" height="350.0" fill="#FFFFFF" stroke="#2A2622" stroke-width="4" />
+<line x1="2125.0" y1="16.0" x2="2125.0" y2="354.0" stroke="#2563EB" stroke-width="7.0" />
+<text x="2213.0" y="174.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700" fill="#1F1C18">D01.4</text>
+<text x="2213.0" y="214.2" text-anchor="middle" font-family="Consolas, monospace" font-size="31" fill="#4A443C">194×350 ↻</text>
+<text x="1400.0" y="2122" text-anchor="middle" font-family="Consolas, monospace" font-size="32" fill="#3F3F46">Длина листа X = 2800 мм </text>
+</g></svg>

@@ -1,0 +1,132 @@
+{
+  "ok": true,
+  "project_id": "tv_stand_1400x400x600",
+  "title": "ТВ-тумба двухуровневая 1400×400×600 мм",
+  "spec_path": "D:\\VibeCodingProjects\\SketchUp\\tv_stand_sketch\\model_spec.json",
+  "output_dir": "D:\\VibeCodingProjects\\SketchUp\\tv_stand_sketch\\production",
+  "verification": {
+    "ok": true,
+    "checks": {
+      "spec_3d_geometry": {
+        "ok": true,
+        "panel_count_3d": 25,
+        "hardware_count_3d": 18,
+        "body_span_mm": [
+          1400.0,
+          400.0,
+          600.0
+        ],
+        "total_span_mm": [
+          1400.0,
+          422.0,
+          600.0
+        ],
+        "errors": [],
+        "warnings": []
+      },
+      "skp_audit": {
+        "status": "pass",
+        "audit_path": "d:\\VibeCodingProjects\\SketchUp\\tv_stand_sketch\\ocl_build\\managed-evidence\\ev_06_mxitem49_bb3810\\audit.json",
+        "skp_span_mm": [
+          1400.0,
+          422.0,
+          600.0
+        ],
+        "expected_span_mm": [
+          1400.0,
+          422.0,
+          600.0
+        ],
+        "component_instances": 47,
+        "expected_min_component_instances": 25,
+        "errors": []
+      },
+      "skp_live_bom_readback": {
+        "status": "pass",
+        "evidence_path": "C:\\Users\\matan\\AppData\\Roaming\\SketchUpLiveMCP\\managed-projects\\su_mxit0ui7_509f1a\\evidence\\ev_06_mxitem49_bb3810.json",
+        "panel_component_instances": 25,
+        "hardware_component_instances": 18,
+        "panel_counts_by_code": {
+          "P01": 2,
+          "P02": 2,
+          "P03": 1,
+          "P04": 1,
+          "P05": 2,
+          "P06": 1,
+          "P07": 1,
+          "P08": 2,
+          "B01": 1,
+          "F01": 2,
+          "D01": 4,
+          "D02": 4,
+          "B02": 2
+        },
+        "ocl_materials": {
+          "sheet_good": 3,
+          "edge": 5,
+          "hardware": 5
+        },
+        "errors": []
+      },
+      "skp_extracted_bom": {
+        "status": "not_run"
+      }
+    }
+  },
+  "totals_byn": {
+    "sheets_and_services": 321.48,
+    "hardware_estimate": 99.0,
+    "grand_total": 420.48
+  },
+  "materials": [
+    {
+      "material_id": "egger_h1145_18",
+      "code": "H1145 ST10",
+      "name": "Дуб Бардолино натуральный",
+      "sheets": 1,
+      "total_blanks": 12,
+      "heuristic": "BFDH_SubStack_LongX",
+      "occupied_width_mm": 1219.0,
+      "billed_area_m2": 3.41,
+      "cut_meters": 19.49,
+      "efficiency_pct": 80.7,
+      "subtotal_byn": 209.57
+    },
+    {
+      "material_id": "egger_w1000_18",
+      "code": "W1000 ST9",
+      "name": "Белый премиум",
+      "sheets": 1,
+      "total_blanks": 10,
+      "heuristic": "BFDH_SubStack_TallStrip",
+      "occupied_width_mm": 544.0,
+      "billed_area_m2": 1.52,
+      "cut_meters": 13.48,
+      "efficiency_pct": 65.8,
+      "subtotal_byn": 91.34
+    },
+    {
+      "material_id": "hdf_white_4",
+      "code": "HDF 4",
+      "name": "ХДФ 4 мм ламинированный белый/крем",
+      "sheets": 1,
+      "total_blanks": 3,
+      "heuristic": "BFDH_SubStack_LongX",
+      "occupied_width_mm": 384.0,
+      "billed_area_m2": 1.08,
+      "cut_meters": 8.45,
+      "efficiency_pct": 68.1,
+      "subtotal_byn": 20.57
+    }
+  ],
+  "files": {
+    "proraspil_xlsx": "D:\\VibeCodingProjects\\SketchUp\\tv_stand_sketch\\production\\PROraspil_order_blank.xlsx",
+    "opencutlist_csv": "D:\\VibeCodingProjects\\SketchUp\\tv_stand_sketch\\production\\opencutlist_parts.csv",
+    "bazis_raskroy_xml": "D:\\VibeCodingProjects\\SketchUp\\tv_stand_sketch\\production\\bazis_raskroy.xml",
+    "specification_md": "D:\\VibeCodingProjects\\SketchUp\\tv_stand_sketch\\production\\specification.md",
+    "cutting_map_egger_h1145_18.svg": "D:\\VibeCodingProjects\\SketchUp\\tv_stand_sketch\\production\\cutting_map_egger_h1145_18.svg",
+    "cutting_map_egger_w1000_18.svg": "D:\\VibeCodingProjects\\SketchUp\\tv_stand_sketch\\production\\cutting_map_egger_w1000_18.svg",
+    "cutting_map_hdf_white_4.svg": "D:\\VibeCodingProjects\\SketchUp\\tv_stand_sketch\\production\\cutting_map_hdf_white_4.svg",
+    "cutting_report.html": "D:\\VibeCodingProjects\\SketchUp\\tv_stand_sketch\\production\\cutting_report.html"
+  }
+}

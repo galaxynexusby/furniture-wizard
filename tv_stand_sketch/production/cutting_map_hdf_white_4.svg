@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2920 2280" width="100%" style="max-width:1100px;height:auto;background:#FAFAF8;border:1px solid #D6D3CD;border-radius:8px;">
+<text x="60" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#18181B">Лист 1: HDF 4 ХДФ 4 мм ламинированный белый/крем (4 мм)</text>
+<text x="60" y="98" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#52525B">Формат 2800×2070 мм | Опиловка 10 мм | Пропил 4 мм | Занято по ширине: 384 мм | Рез: 8.45 м.п. | Без направления текстуры (поворот 90° разрешён)</text>
+<g transform="translate(60,130)">
+<rect x="0" y="0" width="2800" height="2070" fill="#E4E4E7" stroke="#3F3F46" stroke-width="6" />
+<rect x="0" y="0" width="2800" height="384.0" fill="#D6D3CD" opacity="0.7" />
+<rect x="10.0" y="10.0" width="2780.0" height="2050.0" fill="none" stroke="#71717A" stroke-width="3" stroke-dasharray="18,12" />
+<line x1="0" y1="384.0" x2="2800" y2="384.0" stroke="#16A34A" stroke-width="6" stroke-dasharray="22,12" />
+<text x="1400.0" y="1227.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" fill="#15803D">Свободный остаток листа: 2800 × 1686 мм</text>
+<line x1="10.0" y1="374.0" x2="2790.0" y2="374.0" stroke="#64748B" stroke-width="3" stroke-dasharray="10,10" />
+<rect x="10.0" y="10.0" width="1064.0" height="364.0" fill="#EFE8DC" stroke="#2A2622" stroke-width="4" />
+<text x="542.0" y="180.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#1F1C18">B01</text>
+<text x="542.0" y="222.4" text-anchor="middle" font-family="Consolas, monospace" font-size="32" fill="#4A443C">1064×364</text>
+<rect x="1078.0" y="10.0" width="495.0" height="348.0" fill="#EFE8DC" stroke="#2A2622" stroke-width="4" />
+<text x="1325.5" y="172.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#1F1C18">B02.1</text>
+<text x="1325.5" y="214.4" text-anchor="middle" font-family="Consolas, monospace" font-size="32" fill="#4A443C">495×348</text>
+<rect x="1577.0" y="10.0" width="495.0" height="348.0" fill="#EFE8DC" stroke="#2A2622" stroke-width="4" />
+<text x="1824.5" y="172.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#1F1C18">B02.2</text>
+<text x="1824.5" y="214.4" text-anchor="middle" font-family="Consolas, monospace" font-size="32" fill="#4A443C">495×348</text>
+<text x="1400.0" y="2122" text-anchor="middle" font-family="Consolas, monospace" font-size="32" fill="#3F3F46">Длина листа X = 2800 мм </text>
+</g></svg>

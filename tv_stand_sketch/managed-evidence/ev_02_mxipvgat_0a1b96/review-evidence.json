@@ -1,0 +1,173 @@
+{
+  "ok": true,
+  "source": {
+    "path": "C:\\Users\\matan\\.gemini\\antigravity\\brain\\3523dc68-0a13-4890-8f6a-8aa9031a582d\\.user_uploaded\\media_1796976814357_348be532.jpg",
+    "sha256": "15a39cd353951c684eea5767ba3223ca6e95b352a8e6be0ad8e2dd76c60ea167",
+    "original_size": [
+      641,
+      882
+    ],
+    "display_size": [
+      641,
+      882
+    ],
+    "exif_orientation": 1,
+    "coordinates": "exif_transposed_display_pixels"
+  },
+  "sources": [
+    {
+      "path": "C:\\Users\\matan\\.gemini\\antigravity\\brain\\3523dc68-0a13-4890-8f6a-8aa9031a582d\\.user_uploaded\\media_1796976814357_348be532.jpg",
+      "sha256": "15a39cd353951c684eea5767ba3223ca6e95b352a8e6be0ad8e2dd76c60ea167",
+      "original_size": [
+        641,
+        882
+      ],
+      "display_size": [
+        641,
+        882
+      ],
+      "exif_orientation": 1,
+      "coordinates": "exif_transposed_display_pixels"
+    }
+  ],
+  "candidate": {
+    "path": "D:\\VibeCodingProjects\\SketchUp\\tv_stand_sketch\\managed-evidence\\ev_02_mxipvgat_0a1b96\\geometry-whole-perspective.png",
+    "sha256": "f800eac896ad4fe9d8a704b133c2d4a8bd54706ec3094a821b0113d6ce0f845c",
+    "original_size": [
+      1600,
+      1200
+    ],
+    "display_size": [
+      1600,
+      1200
+    ],
+    "exif_orientation": 1,
+    "coordinates": "exif_transposed_display_pixels"
+  },
+  "full_frame_maps": [
+    {
+      "label": "SOURCE REFERENCE 1",
+      "original_size": [
+        641,
+        882
+      ],
+      "display_size": [
+        641,
+        882
+      ],
+      "scale_xy": [
+        1.0,
+        1.0
+      ],
+      "offset_xy": [
+        79,
+        32
+      ],
+      "cropped": false
+    },
+    {
+      "label": "CURRENT COMPARISON",
+      "original_size": [
+        1600,
+        1200
+      ],
+      "display_size": [
+        800,
+        600
+      ],
+      "scale_xy": [
+        0.5,
+        0.5
+      ],
+      "offset_xy": [
+        812,
+        173
+      ],
+      "cropped": false
+    },
+    {
+      "label": "MODEL / FRONT",
+      "original_size": [
+        1600,
+        1200
+      ],
+      "display_size": [
+        800,
+        600
+      ],
+      "scale_xy": [
+        0.5,
+        0.5
+      ],
+      "offset_xy": [
+        0,
+        970
+      ],
+      "cropped": false
+    },
+    {
+      "label": "MODEL / PLAN",
+      "original_size": [
+        1600,
+        1200
+      ],
+      "display_size": [
+        800,
+        600
+      ],
+      "scale_xy": [
+        0.5,
+        0.5
+      ],
+      "offset_xy": [
+        812,
+        970
+      ],
+      "cropped": false
+    }
+  ],
+  "review_sheet": {
+    "path": "D:\\VibeCodingProjects\\SketchUp\\tv_stand_sketch\\managed-evidence\\ev_02_mxipvgat_0a1b96\\review-sheet.png",
+    "sha256": "a68b5934e9dcb2748e852a37754cb5f881feb57400d1af11a398143e4328ee32",
+    "width": 1612,
+    "height": 1582
+  },
+  "regions": [],
+  "additional_images": [],
+  "registration": "not_registered",
+  "architectural_verdict": "not_evaluated",
+  "display_policy": "independent_full_frame_fit",
+  "warning": "Frames are independently fitted, not the same physical scale or camera. No automatic crop, similarity score or architectural approval.",
+  "candidate_views": [
+    {
+      "label": "front",
+      "path": "D:\\VibeCodingProjects\\SketchUp\\tv_stand_sketch\\managed-evidence\\ev_02_mxipvgat_0a1b96\\geometry-whole-front.png",
+      "sha256": "e1aef57ab5d08b583662bb9e0bb5d66bf37a00f799bc33e57c42e6da7931ed0a",
+      "original_size": [
+        1600,
+        1200
+      ],
+      "display_size": [
+        1600,
+        1200
+      ],
+      "exif_orientation": 1,
+      "coordinates": "exif_transposed_display_pixels"
+    },
+    {
+      "label": "plan",
+      "path": "D:\\VibeCodingProjects\\SketchUp\\tv_stand_sketch\\managed-evidence\\ev_02_mxipvgat_0a1b96\\geometry-whole-plan.png",
+      "sha256": "7099c45d253bb387fc17dbad68ca750d48866097da93d1a2dc3f872a8c07eff3",
+      "original_size": [
+        1600,
+        1200
+      ],
+      "display_size": [
+        1600,
+        1200
+      ],
+      "exif_orientation": 1,
+      "coordinates": "exif_transposed_display_pixels"
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "schema_version": 1,
+  "project_id": "tv_stand_1400x400x600",
+  "title": "ТВ-тумба двухуровневая 1400×400×600 мм",
+  "order_number": "TV-1400-01",
+  "customer_note": "По эскизу: верхняя плита 850 мм и левая боковина 36 мм (сращивание 18+18 мм), нижняя секция 1100×400 мм с 2 вкладными ящиками на шариковых направляющих 350 мм.",
+  "overall_body_mm": [1400, 400, 600],
+  "overall_with_hardware_mm": [1400, 422, 600],
+  "workshop": {
+    "kerf_mm": 4,
+    "trim_mm": 10,
+    "min_part_mm": 70,
+    "subtract_edge_from_blank": true,
+    "allow_rotate_no_grain": true,
+    "billing_rule": "workshop_auto",
+    "cut_length_rule": "nesting_cuts"
+  },
+  "panels": [
+    {
+      "code": "P01",
+      "name": "Верхняя крышка (склейка 36 мм)",
+      "role": "carcass_glued_36",
+      "material_id": "egger_h1145_18",
+      "length_x_mm": 850,
+      "width_y_mm": 400,
+      "thickness_z_mm": 18,
+      "qty": 1,
+      "gluing36": true,
+      "edges": { "x1": "2/42", "x2": "none", "y1": "2/42", "y2": "2/42" },
+      "note": "Сращивание 18+18=36 мм; вылет 100 мм над правой стойкой; кромка 2/42 после склейки",
+      "placements": [
+        { "instance_id": "Upper_Top_Layer1", "origin_mm": [0, 0, 564], "axes": ["x", "y", "z"], "layer_index": 1, "phase": "massing" },
+        { "instance_id": "Upper_Top_Layer2", "origin_mm": [0, 0, 582], "axes": ["x", "y", "z"], "layer_index": 2, "phase": "massing" }
+      ]
+    },
+    {
+      "code": "P02",
+      "name": "Левая боковина высокая (склейка 36 мм)",
+      "role": "carcass_glued_36",
+      "material_id": "egger_h1145_18",
+      "length_x_mm": 564,
+      "width_y_mm": 400,
+      "thickness_z_mm": 18,
+      "qty": 1,
+      "gluing36": true,
+      "edges": { "x1": "2/42", "x2": "2/42", "y1": "2/42", "y2": "none" },
+      "note": "Сращивание 18+18=36 мм; текстура вертикально (564 мм); Y1 — нижний торец на пол",
+      "placements": [
+        { "instance_id": "Left_Side_Layer1", "origin_mm": [0, 0, 0], "axes": ["z", "y", "x"], "layer_index": 1, "phase": "massing" },
+        { "instance_id": "Left_Side_Layer2", "origin_mm": [18, 0, 0], "axes": ["z", "y", "x"], "layer_index": 2, "phase": "massing" }
+      ]
+    },
+    {
+      "code": "P03",
+      "name": "Нижнее дно цельное",
+      "role": "carcass",
+      "material_id": "egger_h1145_18",
+      "length_x_mm": 1364,
+      "width_y_mm": 400,
+      "thickness_z_mm": 18,
+      "qty": 1,
+      "gluing36": false,
+      "edges": { "x1": "2/22", "x2": "1/22", "y1": "none", "y2": "2/22" },
+      "note": "Цельное основание 1400-36=1364 мм; Y1 примыкает к левой боковине 36 мм",
+      "placements": [
+        { "instance_id": "Bottom_Base", "origin_mm": [36, 0, 0], "axes": ["x", "y", "z"], "layer_index": 1, "phase": "massing" }
+      ]
+    },
+    {
+      "code": "P04",
+      "name": "Крышка нижней секции",
+      "role": "carcass",
+      "material_id": "egger_h1145_18",
+      "length_x_mm": 1100,
+      "width_y_mm": 400,
+      "thickness_z_mm": 18,
+      "qty": 1,
+      "gluing36": false,
+      "edges": { "x1": "2/22", "x2": "1/22", "y1": "2/22", "y2": "2/22" },
+      "note": "Верх секции ящиков 1100x400 мм (Z=382..400)",
+      "placements": [
+        { "instance_id": "Lower_Top", "origin_mm": [300, 0, 382], "axes": ["x", "y", "z"], "layer_index": 1, "phase": "massing" }
+      ]
+    },
+    {
+      "code": "P05",
+      "name": "Боковина нижней секции",
+      "role": "carcass",
+      "material_id": "egger_h1145_18",
+      "length_x_mm": 364,
+      "width_y_mm": 400,
+      "thickness_z_mm": 18,
+      "qty": 2,
+      "gluing36": false,
+      "edges": { "x1": "2/22", "x2": "1/22", "y1": "none", "y2": "none" },
+      "note": "Левая (X=300) и правая (X=1382) стойки нижней секции; текстура вертикально",
+      "placements": [
+        { "instance_id": "Lower_Left_Side", "origin_mm": [300, 0, 18], "axes": ["z", "y", "x"], "layer_index": 1, "phase": "massing" },
+        { "instance_id": "Lower_Right_Side", "origin_mm": [1382, 0, 18], "axes": ["z", "y", "x"], "layer_index": 1, "phase": "massing" }
+      ]
+    },
+    {
+      "code": "P06",
+      "name": "Центральная перегородка нижней секции",
+      "role": "carcass",
+      "material_id": "egger_h1145_18",
+      "length_x_mm": 364,
+      "width_y_mm": 374,
+      "thickness_z_mm": 18,
+      "qty": 1,
+      "gluing36": false,
+      "edges": { "x1": "1/22", "x2": "none", "y1": "none", "y2": "none" },
+      "note": "Утоплена спереди на 22 мм под вкладные фасады и сзади на 4 мм под ХДФ",
+      "placements": [
+        { "instance_id": "Lower_Center_Divider", "origin_mm": [841, 22, 18], "axes": ["z", "y", "x"], "layer_index": 1, "phase": "massing" }
+      ]
+    },
+    {
+      "code": "P07",
+      "name": "Средняя полка левой открытой ниши",
+      "role": "carcass",
+      "material_id": "egger_h1145_18",
+      "length_x_mm": 264,
+      "width_y_mm": 400,
+      "thickness_z_mm": 18,
+      "qty": 1,
+      "gluing36": false,
+      "edges": { "x1": "2/22", "x2": "2/22", "y1": "none", "y2": "none" },
+      "note": "Ниша сквозная, кромка 2/22 спереди и сзади; высота Z=210..228 мм",
+      "placements": [
+        { "instance_id": "Left_Middle_Shelf", "origin_mm": [36, 0, 210], "axes": ["x", "y", "z"], "layer_index": 1, "phase": "massing" }
+      ]
+    },
+    {
+      "code": "P08",
+      "name": "Верхняя стойка-перемычка под крышкой",
+      "role": "carcass",
+      "material_id": "egger_h1145_18",
+      "length_x_mm": 164,
+      "width_y_mm": 400,
+      "thickness_z_mm": 18,
+      "qty": 2,
+      "gluing36": false,
+      "edges": { "x1": "2/22", "x2": "2/22", "y1": "none", "y2": "none" },
+      "note": "Сквозная верхняя ниша; отступы от X=300: 120 мм и 432 мм (вылет крышки 100 мм)",
+      "placements": [
+        { "instance_id": "Upper_Left_Riser", "origin_mm": [420, 0, 400], "axes": ["z", "y", "x"], "layer_index": 1, "phase": "massing" },
+        { "instance_id": "Upper_Right_Riser", "origin_mm": [732, 0, 400], "axes": ["z", "y", "x"], "layer_index": 1, "phase": "massing" }
+      ]
+    },
+    {
+      "code": "F01",
+      "name": "Фасад выдвижного ящика (вкладной)",
+      "role": "facade",
+      "material_id": "egger_w1000_18",
+      "length_x_mm": 528,
+      "width_y_mm": 360,
+      "thickness_z_mm": 18,
+      "qty": 2,
+      "gluing36": false,
+      "edges": { "x1": "2/22", "x2": "2/22", "y1": "2/22", "y2": "2/22" },
+      "note": "Вкладные фасады; зазоры 2 мм по периметру и 4 мм по центру (X=850)",
+      "placements": [
+        { "instance_id": "Drawer_Front_Left", "origin_mm": [320, 2, 20], "axes": ["x", "z", "y"], "layer_index": 1, "phase": "archetypes" },
+        { "instance_id": "Drawer_Front_Right", "origin_mm": [852, 2, 20], "axes": ["x", "z", "y"], "layer_index": 1, "phase": "replication" }
+      ]
+    },
+    {
+      "code": "D01",
+      "name": "Боковина короба ящика",
+      "role": "drawer_box",
+      "material_id": "egger_w1000_18",
+      "length_x_mm": 350,
+      "width_y_mm": 195,
+      "thickness_z_mm": 18,
+      "qty": 4,
+      "gluing36": false,
+      "edges": { "x1": "none", "x2": "1/22", "y1": "none", "y2": "none" },
+      "note": "Под направляющие 350 мм; кромка 1/22 по верхнему торцу (X2)",
+      "placements": [
+        { "instance_id": "DrawerL_Side_L", "origin_mm": [331, 20, 35], "axes": ["y", "z", "x"], "layer_index": 1, "phase": "archetypes" },
+        { "instance_id": "DrawerL_Side_R", "origin_mm": [810, 20, 35], "axes": ["y", "z", "x"], "layer_index": 1, "phase": "archetypes" },
+        { "instance_id": "DrawerR_Side_L", "origin_mm": [872, 20, 35], "axes": ["y", "z", "x"], "layer_index": 1, "phase": "replication" },
+        { "instance_id": "DrawerR_Side_R", "origin_mm": [1351, 20, 35], "axes": ["y", "z", "x"], "layer_index": 1, "phase": "replication" }
+      ]
+    },
+    {
+      "code": "D02",
+      "name": "Передняя / задняя стенка короба ящика",
+      "role": "drawer_box",
+      "material_id": "egger_w1000_18",
+      "length_x_mm": 461,
+      "width_y_mm": 195,
+      "thickness_z_mm": 18,
+      "qty": 4,
+      "gluing36": false,
+      "edges": { "x1": "none", "x2": "1/22", "y1": "none", "y2": "none" },
+      "note": "Наружная ширина короба 497 мм = 523 - 2x13 мм (зазор под направляющие без проставок)",
+      "placements": [
+        { "instance_id": "DrawerL_Front_Inner", "origin_mm": [349, 20, 35], "axes": ["x", "z", "y"], "layer_index": 1, "phase": "archetypes" },
+        { "instance_id": "DrawerL_Back_Inner", "origin_mm": [349, 352, 35], "axes": ["x", "z", "y"], "layer_index": 1, "phase": "archetypes" },
+        { "instance_id": "DrawerR_Front_Inner", "origin_mm": [890, 20, 35], "axes": ["x", "z", "y"], "layer_index": 1, "phase": "replication" },
+        { "instance_id": "DrawerR_Back_Inner", "origin_mm": [890, 352, 35], "axes": ["x", "z", "y"], "layer_index": 1, "phase": "replication" }
+      ]
+    },
+    {
+      "code": "B01",
+      "name": "Задняя стенка нижней секции ХДФ",
+      "role": "back_hdf",
+      "material_id": "hdf_white_4",
+      "length_x_mm": 1064,
+      "width_y_mm": 364,
+      "thickness_z_mm": 4,
+      "qty": 1,
+      "gluing36": false,
+      "edges": { "x1": "none", "x2": "none", "y1": "none", "y2": "none" },
+      "note": "Вкладная 1064x364 в проём сзади (если накладная сзади на гвозди — пилить 1096x396 мм)",
+      "placements": [
+        { "instance_id": "Lower_Back_HDF", "origin_mm": [318, 396, 18], "axes": ["x", "z", "y"], "layer_index": 1, "phase": "massing" }
+      ]
+    },
+    {
+      "code": "B02",
+      "name": "Дно выдвижного ящика ХДФ",
+      "role": "drawer_bottom_hdf",
+      "material_id": "hdf_white_4",
+      "length_x_mm": 495,
+      "width_y_mm": 348,
+      "thickness_z_mm": 4,
+      "qty": 2,
+      "gluing36": false,
+      "edges": { "x1": "none", "x2": "none", "y1": "none", "y2": "none" },
+      "note": "Накладное снизу на короб 497x350 мм (подрезка по 1 мм по периметру)",
+      "placements": [
+        { "instance_id": "DrawerL_Bottom_HDF", "origin_mm": [332, 21, 31], "axes": ["x", "y", "z"], "layer_index": 1, "phase": "archetypes" },
+        { "instance_id": "DrawerR_Bottom_HDF", "origin_mm": [873, 21, 31], "axes": ["x", "y", "z"], "layer_index": 1, "phase": "replication" }
+      ]
+    }
+  ],
+  "hardware": [
+    {
+      "code": "H01",
+      "name": "Ручка мебельная скоба/рейлинг",
+      "category": "Ручки",
+      "qty": 2,
+      "unit": "шт.",
+      "spec": "Межцентровое 160 мм, длина 180 мм, выступ 24 мм",
+      "unit_price_byn": 12.0,
+      "note": "Центровка по фасаду: отверстия на 184 и 344 мм от края фасада, 45 мм от верха",
+      "placements_3d": [
+        { "name": "HandleL_Post_L", "definition_name": "H01_Post", "origin_mm": [504, -14, 333], "size_mm": [10, 16, 8], "rgb": [110, 116, 124], "phase": "archetypes" },
+        { "name": "HandleL_Post_R", "definition_name": "H01_Post", "origin_mm": [654, -14, 333], "size_mm": [10, 16, 8], "rgb": [110, 116, 124], "phase": "archetypes" },
+        { "name": "HandleL_Bar",    "definition_name": "H01_Bar",  "origin_mm": [494, -22, 332], "size_mm": [180, 8, 10], "rgb": [110, 116, 124], "phase": "archetypes" },
+        { "name": "HandleR_Post_L", "definition_name": "H01_Post", "origin_mm": [1036, -14, 333], "size_mm": [10, 16, 8], "rgb": [110, 116, 124], "phase": "replication" },
+        { "name": "HandleR_Post_R", "definition_name": "H01_Post", "origin_mm": [1186, -14, 333], "size_mm": [10, 16, 8], "rgb": [110, 116, 124], "phase": "replication" },
+        { "name": "HandleR_Bar",    "definition_name": "H01_Bar",  "origin_mm": [1026, -22, 332], "size_mm": [180, 8, 10], "rgb": [110, 116, 124], "phase": "replication" }
+      ]
+    },
+    {
+      "code": "H02",
+      "name": "Направляющие шариковые полного выдвижения 350 мм",
+      "category": "Направляющие",
+      "qty": 2,
+      "unit": "компл.",
+      "spec": "L=350 мм, H=45 мм, толщина 12.7 мм (26 мм на ящик)",
+      "unit_price_byn": 18.0,
+      "note": "Монтаж на боковины с отступом 20 мм вглубь от передней кромки (под вкладной фасад!)",
+      "placements_3d": [
+        { "name": "Slide_LeftBay_L",  "definition_name": "H02_Slide350", "origin_mm": [318, 20, 110],  "size_mm": [12, 350, 45], "rgb": [156, 162, 168], "phase": "variants" },
+        { "name": "Slide_LeftBay_R",  "definition_name": "H02_Slide350", "origin_mm": [829, 20, 110],  "size_mm": [12, 350, 45], "rgb": [156, 162, 168], "phase": "variants" },
+        { "name": "Slide_RightBay_L", "definition_name": "H02_Slide350", "origin_mm": [859, 20, 110],  "size_mm": [12, 350, 45], "rgb": [156, 162, 168], "phase": "variants" },
+        { "name": "Slide_RightBay_R", "definition_name": "H02_Slide350", "origin_mm": [1370, 20, 110], "size_mm": [12, 350, 45], "rgb": [156, 162, 168], "phase": "variants" }
+      ]
+    },
+    {
+      "code": "H03",
+      "name": "Полкодержатель металлический Ø5 мм",
+      "category": "Крепёж полок",
+      "qty": 4,
+      "unit": "шт.",
+      "spec": "Штырь Ø5 мм с плоской полкой",
+      "unit_price_byn": 0.4,
+      "note": "Под среднюю полку левой ниши (Z=202..210)",
+      "placements_3d": [
+        { "name": "ShelfPin_FL", "definition_name": "H03_ShelfPin", "origin_mm": [36, 55, 202],  "size_mm": [8, 10, 8], "rgb": [156, 162, 168], "phase": "variants" },
+        { "name": "ShelfPin_BL", "definition_name": "H03_ShelfPin", "origin_mm": [36, 335, 202], "size_mm": [8, 10, 8], "rgb": [156, 162, 168], "phase": "variants" },
+        { "name": "ShelfPin_FR", "definition_name": "H03_ShelfPin", "origin_mm": [292, 55, 202], "size_mm": [8, 10, 8], "rgb": [156, 162, 168], "phase": "variants" },
+        { "name": "ShelfPin_BR", "definition_name": "H03_ShelfPin", "origin_mm": [292, 335, 202],"size_mm": [8, 10, 8], "rgb": [156, 162, 168], "phase": "variants" }
+      ]
+    },
+    {
+      "code": "H04",
+      "name": "Стяжка эксцентриковая Minifix + шкант 8×30",
+      "category": "Стяжки скрытые",
+      "qty": 16,
+      "unit": "компл.",
+      "spec": "Minifix Ø15 мм + шток 24 мм + шкант 8×30 мм",
+      "unit_price_byn": 1.2,
+      "note": "Скрытое крепление верхней плиты 36 мм, нижней крышки и левой боковины без заглушек снаружи"
+    },
+    {
+      "code": "H05",
+      "name": "Конфирмат (евровинт) 7×50 мм + заглушки",
+      "category": "Крепёж",
+      "qty": 40,
+      "unit": "шт.",
+      "spec": "7×50 мм, шестигранник HEX 4",
+      "unit_price_byn": 0.15,
+      "note": "Сборка дна снизу, крепление верхних стоек снизу вверх из полости ящика, сборка коробов"
+    },
+    {
+      "code": "H06",
+      "name": "Винт для ручек M4×40 мм (под сдвоенную стенку 36 мм)",
+      "category": "Крепёж ручек",
+      "qty": 4,
+      "unit": "шт.",
+      "spec": "M4×40 мм (замена штатных M4×22 под фасад 18 + короб 18 мм)",
+      "unit_price_byn": 0.25,
+      "note": "Обязательно докупить — стандартные винты из комплекта ручек коротки"
+    },
+    {
+      "code": "H07",
+      "name": "Саморезы 3.5×16 мм и 4×30 мм",
+      "category": "Крепёж",
+      "qty": 100,
+      "unit": "шт.",
+      "spec": "3.5×16 мм (направляющие + ХДФ) и 4×30 мм (крепление фасадов к коробам изнутри)",
+      "unit_price_byn": 0.06,
+      "note": "С запасом"
+    },
+    {
+      "code": "H08",
+      "name": "Подпятник / опора мебельная (войлок или пластик 5 мм)",
+      "category": "Опоры",
+      "qty": 8,
+      "unit": "шт.",
+      "spec": "Защита нижних торцов ЛДСП от влаги и царапин пола",
+      "unit_price_byn": 0.5,
+      "note": "2 шт. под левую боковину 36 мм + 6 шт. по периметру и центру дна"
+    },
+    {
+      "code": "H09",
+      "name": "Уголок мебельный внутренний задний",
+      "category": "Крепёж",
+      "qty": 2,
+      "unit": "шт.",
+      "spec": "Стальной уголок 20×20×16 мм",
+      "unit_price_byn": 0.6,
+      "note": "Дополнительная фиксация верхних задних углов нижней секции",
+      "placements_3d": [
+        { "name": "RearBracket_L_V", "definition_name": "H09_BrkV", "origin_mm": [318, 380, 362], "size_mm": [3, 16, 20], "rgb": [156, 162, 168], "phase": "facade_detail" },
+        { "name": "RearBracket_L_H", "definition_name": "H09_BrkH", "origin_mm": [321, 380, 379], "size_mm": [17, 16, 3], "rgb": [156, 162, 168], "phase": "facade_detail" },
+        { "name": "RearBracket_R_V", "definition_name": "H09_BrkV", "origin_mm": [1379, 380, 362], "size_mm": [3, 16, 20], "rgb": [156, 162, 168], "phase": "facade_detail" },
+        { "name": "RearBracket_R_H", "definition_name": "H09_BrkH", "origin_mm": [1362, 380, 379], "size_mm": [17, 16, 3], "rgb": [156, 162, 168], "phase": "facade_detail" }
+      ]
+    }
+  ],
+  "visual_only": [
+    { "name": "Shadow_Reveal_Center",    "origin_mm": [848.5, 3.5, 18.0],  "size_mm": [3.0, 16.5, 364.0],  "rgb": [46, 44, 42], "phase": "facade_detail" },
+    { "name": "Shadow_Reveal_Left",      "origin_mm": [318.5, 3.5, 18.0],  "size_mm": [1.0, 16.5, 364.0],  "rgb": [46, 44, 42], "phase": "facade_detail" },
+    { "name": "Shadow_Reveal_Right",     "origin_mm": [1380.5, 3.5, 18.0], "size_mm": [1.0, 16.5, 364.0],  "rgb": [46, 44, 42], "phase": "facade_detail" },
+    { "name": "Shadow_Reveal_Top_Left",  "origin_mm": [320.0, 3.5, 380.5], "size_mm": [528.0, 16.5, 1.0],  "rgb": [46, 44, 42], "phase": "facade_detail" },
+    { "name": "Shadow_Reveal_Top_Right", "origin_mm": [852.0, 3.5, 380.5], "size_mm": [528.0, 16.5, 1.0],  "rgb": [46, 44, 42], "phase": "facade_detail" },
+    { "name": "Shadow_Reveal_Bot_Left",  "origin_mm": [320.0, 3.5, 18.5],  "size_mm": [528.0, 16.5, 1.0],  "rgb": [46, 44, 42], "phase": "facade_detail" },
+    { "name": "Shadow_Reveal_Bot_Right", "origin_mm": [852.0, 3.5, 18.5],  "size_mm": [528.0, 16.5, 1.0],  "rgb": [46, 44, 42], "phase": "facade_detail" }
+  ],
+  "assembly_steps": [
+    "Закажите в распилочном цеху раскрой ЛДСП 18 мм по бланку PROraspil_order_blank.xlsx, сращивание 2 деталей до 36 мм (P01 и P02) и кромление ПВХ.",
+    "Соберите основание нижней секции: к общему дну P03 (1364×400) снизу конфирматами 7×50 прикрутите левую боковину P05 (отступ 264 мм от левого края), правую боковину P05 (заподлицо справа) и центральную перегородку P06 (строго по центру нижнего модуля, утоплена спереди на 22 мм).",
+    "До установки нижней крышки прикрутите корпусные части шариковых направляющих 350 мм (H02) на одинаковой высоте (~120 мм от дна) с отступом 20 мм вглубь от передней кромки корпуса (под вкладные фасады).",
+    "Установите крышку нижней секции P04 (1100×400) на эксцентрики Minifix + шканты. Выровняйте диагонали и закрепите заднюю стенку ХДФ B01.",
+    "Закрепите две верхние стойки P08 (164×400) на крышке P04 конфирматами снизу вверх (из полости левого ящика) с отступами 120 мм и 432 мм от левого края крышки P04 (остаётся свес 100 мм).",
+    "Присоедините левую боковину 36 мм (P02) к левому торцу дна P03, установите полкодержатели H03 и среднюю полку P07 (на высоте Z=210 мм), накройте конструкцию верхней крышкой 36 мм (P01) на Minifix + шканты. Установите подпятники H08 снизу.",
+    "Соберите 2 короба ящиков (D01 + D02, наружный габарит 497×350×195 мм), выровняйте диагонали, прикрутите снизу дно ХДФ B02 (495×348 мм) и ответные части направляющих, вставьте ящики в тумбу.",
+    "Навесьте вкладные фасады F01 (528×360 мм) через прокладки 2 мм и двусторонний скотч, выдерживая центральный шов 4 мм ровно под правым краем верхней плиты (X=850), прикрутите изнутри саморезами 4×30 мм, затем просверлите отверстия Ø5 мм (184 и 344 мм от края фасада, 45 мм от верха) и закрепите ручки H01 винтами M4×40 мм."
+  ]
+}

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2920 2280" width="100%" style="max-width:1100px;height:auto;background:#FAFAF8;border:1px solid #D6D3CD;border-radius:8px;">
+<text x="60" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#18181B">Лист 1: H1145 ST10 Дуб Бардолино натуральный (18 мм)</text>
+<text x="60" y="98" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#52525B">Формат 2800×2070 мм | Опиловка 10 мм | Пропил 4 мм | Занято по ширине: 1219 мм | Рез: 19.49 м.п. | Текстура вдоль X →</text>
+<g transform="translate(60,130)">
+<rect x="0" y="0" width="2800" height="2070" fill="#E4E4E7" stroke="#3F3F46" stroke-width="6" />
+<rect x="0" y="0" width="2800" height="1219.0" fill="#D6D3CD" opacity="0.7" />
+<rect x="10.0" y="10.0" width="2780.0" height="2050.0" fill="none" stroke="#71717A" stroke-width="3" stroke-dasharray="18,12" />
+<line x1="0" y1="1219.0" x2="2800" y2="1219.0" stroke="#16A34A" stroke-width="6" stroke-dasharray="22,12" />
+<text x="1400.0" y="1644.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" fill="#15803D">Свободный остаток листа: 2800 × 851 мм</text>
+<line x1="10.0" y1="408.0" x2="2790.0" y2="408.0" stroke="#64748B" stroke-width="3" stroke-dasharray="10,10" />
+<rect x="10.0" y="10.0" width="846.0" height="398.0" fill="#F3E5D0" stroke="#2A2622" stroke-width="4" />
+<line x1="16.0" y1="19.0" x2="850.0" y2="19.0" stroke="#B91C1C" stroke-width="14.0" />
+<line x1="19.0" y1="16.0" x2="19.0" y2="402.0" stroke="#B91C1C" stroke-width="14.0" />
+<line x1="847.0" y1="16.0" x2="847.0" y2="402.0" stroke="#B91C1C" stroke-width="14.0" />
+<text x="433.0" y="197.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#1F1C18">P01 (слой 1)</text>
+<text x="433.0" y="239.4" text-anchor="middle" font-family="Consolas, monospace" font-size="32" fill="#4A443C">846×398</text>
+<rect x="860.0" y="10.0" width="846.0" height="398.0" fill="#EAD2B3" stroke="#2A2622" stroke-width="4" />
+<text x="1283.0" y="197.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#1F1C18">P01 (слой 2)</text>
+<text x="1283.0" y="239.4" text-anchor="middle" font-family="Consolas, monospace" font-size="32" fill="#4A443C">846×398</text>
+<rect x="1710.0" y="10.0" width="364.0" height="397.0" fill="#F3E5D0" stroke="#2A2622" stroke-width="4" />
+<line x1="1716.0" y1="19.0" x2="2068.0" y2="19.0" stroke="#D97706" stroke-width="11.0" />
+<line x1="1716.0" y1="398.0" x2="2068.0" y2="398.0" stroke="#2563EB" stroke-width="7.0" />
+<text x="1892.0" y="197.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#1F1C18">P05.1</text>
+<text x="1892.0" y="238.9" text-anchor="middle" font-family="Consolas, monospace" font-size="32" fill="#4A443C">364×397</text>
+<rect x="2078.0" y="10.0" width="364.0" height="397.0" fill="#F3E5D0" stroke="#2A2622" stroke-width="4" />
+<line x1="2084.0" y1="19.0" x2="2436.0" y2="19.0" stroke="#D97706" stroke-width="11.0" />
+<line x1="2084.0" y1="398.0" x2="2436.0" y2="398.0" stroke="#2563EB" stroke-width="7.0" />
+<text x="2260.0" y="197.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#1F1C18">P05.2</text>
+<text x="2260.0" y="238.9" text-anchor="middle" font-family="Consolas, monospace" font-size="32" fill="#4A443C">364×397</text>
+<line x1="10.0" y1="809.0" x2="2790.0" y2="809.0" stroke="#64748B" stroke-width="3" stroke-dasharray="10,10" />
+<rect x="10.0" y="412.0" width="1362.0" height="397.0" fill="#F3E5D0" stroke="#2A2622" stroke-width="4" />
+<line x1="16.0" y1="421.0" x2="1366.0" y2="421.0" stroke="#D97706" stroke-width="11.0" />
+<line x1="16.0" y1="800.0" x2="1366.0" y2="800.0" stroke="#2563EB" stroke-width="7.0" />
+<line x1="1363.0" y1="418.0" x2="1363.0" y2="803.0" stroke="#D97706" stroke-width="11.0" />
+<text x="691.0" y="599.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#1F1C18">P03</text>
+<text x="691.0" y="640.9" text-anchor="middle" font-family="Consolas, monospace" font-size="32" fill="#4A443C">1362×397</text>
+<rect x="1376.0" y="412.0" width="1096.0" height="397.0" fill="#F3E5D0" stroke="#2A2622" stroke-width="4" />
+<line x1="1382.0" y1="421.0" x2="2466.0" y2="421.0" stroke="#D97706" stroke-width="11.0" />
+<line x1="1382.0" y1="800.0" x2="2466.0" y2="800.0" stroke="#2563EB" stroke-width="7.0" />
+<line x1="1385.0" y1="418.0" x2="1385.0" y2="803.0" stroke="#D97706" stroke-width="11.0" />
+<line x1="2463.0" y1="418.0" x2="2463.0" y2="803.0" stroke="#D97706" stroke-width="11.0" />
+<text x="1924.0" y="599.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#1F1C18">P04</text>
+<text x="1924.0" y="640.9" text-anchor="middle" font-family="Consolas, monospace" font-size="32" fill="#4A443C">1096×397</text>
+<line x1="10.0" y1="1209.0" x2="2790.0" y2="1209.0" stroke="#64748B" stroke-width="3" stroke-dasharray="10,10" />
+<rect x="10.0" y="813.0" width="562.0" height="396.0" fill="#F3E5D0" stroke="#2A2622" stroke-width="4" />
+<line x1="16.0" y1="822.0" x2="566.0" y2="822.0" stroke="#B91C1C" stroke-width="14.0" />
+<line x1="16.0" y1="1200.0" x2="566.0" y2="1200.0" stroke="#B91C1C" stroke-width="14.0" />
+<line x1="19.0" y1="819.0" x2="19.0" y2="1203.0" stroke="#B91C1C" stroke-width="14.0" />
+<text x="291.0" y="999.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#1F1C18">P02 (слой 1)</text>
+<text x="291.0" y="1041.4" text-anchor="middle" font-family="Consolas, monospace" font-size="32" fill="#4A443C">562×396</text>
+<rect x="576.0" y="813.0" width="562.0" height="396.0" fill="#EAD2B3" stroke="#2A2622" stroke-width="4" />
+<text x="857.0" y="999.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#1F1C18">P02 (слой 2)</text>
+<text x="857.0" y="1041.4" text-anchor="middle" font-family="Consolas, monospace" font-size="32" fill="#4A443C">562×396</text>
+<rect x="1142.0" y="813.0" width="264.0" height="396.0" fill="#F3E5D0" stroke="#2A2622" stroke-width="4" />
+<line x1="1148.0" y1="822.0" x2="1400.0" y2="822.0" stroke="#D97706" stroke-width="11.0" />
+<line x1="1148.0" y1="1200.0" x2="1400.0" y2="1200.0" stroke="#D97706" stroke-width="11.0" />
+<text x="1274.0" y="999.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#1F1C18">P07</text>
+<text x="1274.0" y="1041.4" text-anchor="middle" font-family="Consolas, monospace" font-size="32" fill="#4A443C">264×396</text>
+<rect x="1410.0" y="813.0" width="164.0" height="396.0" fill="#F3E5D0" stroke="#2A2622" stroke-width="4" />
+<line x1="1416.0" y1="822.0" x2="1568.0" y2="822.0" stroke="#D97706" stroke-width="11.0" />
+<line x1="1416.0" y1="1200.0" x2="1568.0" y2="1200.0" stroke="#D97706" stroke-width="11.0" />
+<text x="1492.0" y="1001.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="700" fill="#1F1C18">P08.1</text>
+<text x="1492.0" y="1035.7" text-anchor="middle" font-family="Consolas, monospace" font-size="26" fill="#4A443C">164×396</text>
+<rect x="1578.0" y="813.0" width="164.0" height="396.0" fill="#F3E5D0" stroke="#2A2622" stroke-width="4" />
+<line x1="1584.0" y1="822.0" x2="1736.0" y2="822.0" stroke="#D97706" stroke-width="11.0" />
+<line x1="1584.0" y1="1200.0" x2="1736.0" y2="1200.0" stroke="#D97706" stroke-width="11.0" />
+<text x="1660.0" y="1001.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="700" fill="#1F1C18">P08.2</text>
+<text x="1660.0" y="1035.7" text-anchor="middle" font-family="Consolas, monospace" font-size="26" fill="#4A443C">164×396</text>
+<rect x="1746.0" y="813.0" width="364.0" height="373.0" fill="#F3E5D0" stroke="#2A2622" stroke-width="4" />
+<line x1="1752.0" y1="822.0" x2="2104.0" y2="822.0" stroke="#2563EB" stroke-width="7.0" />
+<text x="1928.0" y="988.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#1F1C18">P06</text>
+<text x="1928.0" y="1029.9" text-anchor="middle" font-family="Consolas, monospace" font-size="32" fill="#4A443C">364×373</text>
+<text x="1400.0" y="2122" text-anchor="middle" font-family="Consolas, monospace" font-size="32" fill="#3F3F46">Длина листа X = 2800 мм (вдоль текстуры →)</text>
+</g></svg>

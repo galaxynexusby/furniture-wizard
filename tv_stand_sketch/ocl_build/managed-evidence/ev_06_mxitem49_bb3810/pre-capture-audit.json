@@ -1,0 +1,743 @@
+{
+  "schema_version": 1,
+  "audit_detail": "compact",
+  "project_id": "su_mxit0ui7_509f1a",
+  "model": {
+    "ok": true,
+    "object_id": 60,
+    "path": "C:\\Users\\matan\\AppData\\Roaming\\SketchUpLiveMCP\\temp-models\\managed-su_mxinoijv_84ac4d-20261211072025.skp",
+    "title": "managed-su_mxinoijv_84ac4d-20261211072025"
+  },
+  "root": {
+    "name": "Managed_Project_su_mxit0ui7_509f1a",
+    "persistent_id": 31340,
+    "bounds_inches": [
+      0.0,
+      -0.8661417,
+      0.0,
+      55.1181102,
+      15.7480315,
+      23.6220472
+    ],
+    "counts": {
+      "max_depth": 3,
+      "entities": 1109,
+      "groups": 20,
+      "component_instances": 47,
+      "edges": 696,
+      "faces": 340
+    },
+    "audit_detail": "compact"
+  },
+  "phases": [
+    {
+      "name": "01_massing",
+      "phase": "massing",
+      "step_index": 0,
+      "persistent_id": 31342,
+      "bounds_inches": [
+        0.0,
+        0.0,
+        0.0,
+        55.1181102,
+        15.7480315,
+        23.6220472
+      ],
+      "counts": {
+        "max_depth": 2,
+        "entities": 249,
+        "groups": 1,
+        "component_instances": 13,
+        "edges": 156,
+        "faces": 78
+      },
+      "work_unit_id": null,
+      "visible_detail_systems": [
+
+      ],
+      "unique_details": [
+
+      ]
+    },
+    {
+      "name": "02_archetypes",
+      "phase": "archetypes",
+      "step_index": 1,
+      "persistent_id": 31709,
+      "bounds_inches": [
+        0.0,
+        -0.8661417,
+        0.0,
+        33.3858268,
+        14.5669291,
+        14.9606299
+      ],
+      "counts": {
+        "max_depth": 2,
+        "entities": 174,
+        "component_instances": 11,
+        "edges": 108,
+        "faces": 54
+      },
+      "work_unit_id": null,
+      "visible_detail_systems": [
+        {
+          "id": "ocl_inset_drawer_pair",
+          "kind": "inset_drawer_front_and_box",
+          "source_cue": "two identical inset drawer fronts with top bar handles and factory-spec 497 mm drawer boxes",
+          "instances": 2,
+          "prototype": "ocl_drawer_front",
+          "host": "lower_cabinet_1100x400",
+          "valid": true,
+          "actual_instances": 1
+        }
+      ],
+      "unique_details": [
+
+      ]
+    },
+    {
+      "name": "03_replication",
+      "phase": "replication",
+      "step_index": 2,
+      "persistent_id": 31916,
+      "bounds_inches": [
+        0.0,
+        -0.8661417,
+        0.0,
+        54.3307087,
+        14.5669291,
+        14.9606299
+      ],
+      "counts": {
+        "max_depth": 2,
+        "entities": 174,
+        "component_instances": 11,
+        "edges": 108,
+        "faces": 54
+      },
+      "work_unit_id": null,
+      "visible_detail_systems": [
+
+      ],
+      "unique_details": [
+
+      ]
+    },
+    {
+      "name": "04_variants",
+      "phase": "variants",
+      "step_index": 3,
+      "persistent_id": 31921,
+      "bounds_inches": [
+        0.0,
+        0.0,
+        0.0,
+        54.4094488,
+        14.5669291,
+        8.2677165
+      ],
+      "counts": {
+        "max_depth": 2,
+        "entities": 154,
+        "groups": 1,
+        "component_instances": 8,
+        "edges": 96,
+        "faces": 48
+      },
+      "work_unit_id": null,
+      "visible_detail_systems": [
+
+      ],
+      "unique_details": [
+
+      ]
+    },
+    {
+      "name": "05_facade_detail",
+      "phase": "facade_detail",
+      "step_index": 4,
+      "persistent_id": 31998,
+      "bounds_inches": [
+        0.0,
+        0.0,
+        0.0,
+        54.4094488,
+        15.5905512,
+        15.0393701
+      ],
+      "counts": {
+        "max_depth": 2,
+        "entities": 351,
+        "groups": 12,
+        "component_instances": 4,
+        "edges": 228,
+        "faces": 106
+      },
+      "work_unit_id": null,
+      "visible_detail_systems": [
+
+      ],
+      "unique_details": [
+        {
+          "id": "ocl_finishing_details",
+          "kind": "brackets_escutcheons_and_visual_reveals",
+          "source_cue": "crisp drawer dividing seams on Visual_Only tag, handle escutcheons, and rear corner brackets",
+          "host": "lower_cabinet_1100x400",
+          "persistent_id": 32001,
+          "name": "TVStand_OCL_Details_And_Visual_Reveals"
+        }
+      ]
+    },
+    {
+      "name": "06_finish",
+      "phase": "finish",
+      "step_index": 5,
+      "persistent_id": 32548,
+      "bounds_inches": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": {
+        "max_depth": 0,
+        "entities": 1
+      },
+      "work_unit_id": null,
+      "visible_detail_systems": [
+
+      ],
+      "unique_details": [
+
+      ]
+    }
+  ],
+  "work_units": [
+
+  ],
+  "visible_detail_systems": [
+    {
+      "id": "ocl_inset_drawer_pair",
+      "kind": "inset_drawer_front_and_box",
+      "source_cue": "two identical inset drawer fronts with top bar handles and factory-spec 497 mm drawer boxes",
+      "instances": 2,
+      "prototype": "ocl_drawer_front",
+      "host": "lower_cabinet_1100x400",
+      "valid": true,
+      "actual_instances": 1
+    }
+  ],
+  "unique_details": [
+    {
+      "id": "ocl_finishing_details",
+      "kind": "brackets_escutcheons_and_visual_reveals",
+      "source_cue": "crisp drawer dividing seams on Visual_Only tag, handle escutcheons, and rear corner brackets",
+      "host": "lower_cabinet_1100x400",
+      "persistent_id": 32001,
+      "name": "TVStand_OCL_Details_And_Visual_Reveals",
+      "valid": true,
+      "counts": {
+        "max_depth": 1,
+        "entities": 349,
+        "component_instances": 4,
+        "edges": 228,
+        "faces": 106,
+        "groups": 11
+      },
+      "bounds_inches": [
+        12.519685,
+        0.0,
+        0.7086614,
+        54.4094488,
+        15.5905512,
+        15.0393701
+      ]
+    }
+  ],
+  "projection_subjects": [
+    {
+      "id": "tv_stand_ocl_main",
+      "role": "focal_building",
+      "persistent_id": 31345,
+      "name": "TVStand_OCL_Primary_Carcass",
+      "bounds_inches": [
+        0.0,
+        0.0,
+        0.0,
+        55.1181102,
+        15.7480315,
+        23.6220472
+      ],
+      "screen_bbox_normalized": [
+        0.117311,
+        0.136131,
+        1.133312,
+        1.273084
+      ],
+      "valid": true
+    }
+  ],
+  "structure": {
+    "archetypes": [
+      {
+        "id": "ocl_drawer_front",
+        "family": "inset_drawer_front_with_handle",
+        "source_cue": "528x360x18 mm inset satin-white drawer front with centered 180 mm bar pull",
+        "persistent_id": 31813,
+        "definition_name": "TVStand_OCL_Drawer_Front",
+        "definition_guid": "012d4dac-7c37-4825-9a68-4ca65a7bfe5a",
+        "valid": true,
+        "counts": {
+          "max_depth": 1,
+          "entities": 76,
+          "component_instances": 4,
+          "edges": 48,
+          "faces": 24
+        },
+        "bounds_inches": [
+          12.5984252,
+          -0.8661417,
+          0.7874016,
+          33.3858268,
+          0.7874016,
+          14.9606299
+        ]
+      },
+      {
+        "id": "ocl_drawer_box",
+        "family": "drawer_box_497x350",
+        "source_cue": "497x350x195 mm drawer box with 4 mm HDF bottom and exact 13 mm side slide clearances",
+        "persistent_id": 31914,
+        "definition_name": "TVStand_OCL_Drawer_Box",
+        "definition_guid": "ae624791-3818-4818-90d5-cd63d0397810",
+        "valid": true,
+        "counts": {
+          "max_depth": 1,
+          "entities": 95,
+          "component_instances": 5,
+          "edges": 60,
+          "faces": 30
+        },
+        "bounds_inches": [
+          13.0314961,
+          0.7874016,
+          1.2204724,
+          32.5984252,
+          14.5669291,
+          9.0551181
+        ]
+      }
+    ],
+    "replication_systems": [
+      {
+        "id": "ocl_drawer_front_pair",
+        "archetype_id": "ocl_drawer_front",
+        "source_cue": "right inset drawer front (528x360x18) with 4 mm center reveal at X=850",
+        "definition_guid": "012d4dac-7c37-4825-9a68-4ca65a7bfe5a",
+        "definition_name": "TVStand_OCL_Drawer_Front",
+        "instance_pids": [
+          31918
+        ],
+        "expected_placements": [
+          {
+            "persistent_id": 31918,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              33.5433071,
+              0.0787402,
+              0.7874016,
+              1.0
+            ],
+            "path_pids": [
+              31340,
+              31916,
+              31918
+            ],
+            "world_transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              33.5433071,
+              0.0787402,
+              0.7874016,
+              1.0
+            ]
+          }
+        ],
+        "expected_instances": 1,
+        "actual_instances": 1,
+        "invalid_instance_pids": [
+
+        ],
+        "duplicate_instance_pids": [
+
+        ],
+        "definition_mismatch_pids": [
+
+        ],
+        "instance_placements": [
+          {
+            "persistent_id": 31918,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              33.5433071,
+              0.0787402,
+              0.7874016,
+              1.0
+            ],
+            "bounds_inches": [
+              33.5433071,
+              -0.8661417,
+              0.7874016,
+              54.3307087,
+              0.7874016,
+              14.9606299
+            ]
+          }
+        ],
+        "placement_mismatch_pids": [
+
+        ],
+        "path_mismatch_pids": [
+
+        ],
+        "placement_contract_missing": false,
+        "valid": true
+      },
+      {
+        "id": "ocl_drawer_box_pair",
+        "archetype_id": "ocl_drawer_box",
+        "source_cue": "right drawer box (497x350x195) centered in right 523 mm bay with 13 mm slide clearances",
+        "definition_guid": "ae624791-3818-4818-90d5-cd63d0397810",
+        "definition_name": "TVStand_OCL_Drawer_Box",
+        "instance_pids": [
+          31919
+        ],
+        "expected_placements": [
+          {
+            "persistent_id": 31919,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              34.3307087,
+              0.7874016,
+              1.2204724,
+              1.0
+            ],
+            "path_pids": [
+              31340,
+              31916,
+              31919
+            ],
+            "world_transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              34.3307087,
+              0.7874016,
+              1.2204724,
+              1.0
+            ]
+          }
+        ],
+        "expected_instances": 1,
+        "actual_instances": 1,
+        "invalid_instance_pids": [
+
+        ],
+        "duplicate_instance_pids": [
+
+        ],
+        "definition_mismatch_pids": [
+
+        ],
+        "instance_placements": [
+          {
+            "persistent_id": 31919,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              34.3307087,
+              0.7874016,
+              1.2204724,
+              1.0
+            ],
+            "bounds_inches": [
+              34.3307087,
+              0.7874016,
+              1.2204724,
+              53.8976378,
+              14.5669291,
+              9.0551181
+            ]
+          }
+        ],
+        "placement_mismatch_pids": [
+
+        ],
+        "path_mismatch_pids": [
+
+        ],
+        "placement_contract_missing": false,
+        "valid": true
+      }
+    ],
+    "variants": [
+      {
+        "id": "ocl_slides_and_shelf_pins",
+        "kind": "telescopic_slides_and_shelf_pins",
+        "source_cue": "350 mm telescopic slides in exact 13 mm side clearances and 4 steel shelf support pins",
+        "persistent_id": 31924,
+        "valid": true,
+        "bounds_inches": [
+          1.4173228,
+          0.7874016,
+          4.3307087,
+          54.4094488,
+          14.5669291,
+          8.2677165
+        ]
+      }
+    ]
+  },
+  "camera": {
+    "eye": [
+      56.64743704563402,
+      -36.37104379891997,
+      21.81141669520359
+    ],
+    "target": [
+      35.91619518070766,
+      -7.13198703197714,
+      15.79295367572392
+    ],
+    "up": [
+      -0.09577875902707389,
+      0.13508503689775941,
+      0.9861939272402588
+    ],
+    "perspective": true,
+    "fov": 35.0,
+    "height": null,
+    "aspect_ratio": 0.0,
+    "fov_is_height": true,
+    "two_point": false,
+    "viewport_pixels": [
+      1505,
+      884
+    ],
+    "ok": true
+  },
+  "root_form_summary": {
+    "width_inches": 55.11811,
+    "depth_inches": 16.614173,
+    "height_inches": 23.622047,
+    "plan_short": 16.614173,
+    "plan_long": 55.11811,
+    "plan_aspect": 3.317536,
+    "height_to_width": 0.428571,
+    "height_to_thickness": 1.421801
+  },
+  "massing_summary": {
+    "main_body_count": 5,
+    "dominant_body_footprint_ratio": 0.303573,
+    "bodies": [
+      {
+        "name": "TVStand_OCL_Primary_Carcass",
+        "persistent_id": 31345,
+        "subject_kind": null,
+        "width_inches": 55.11811,
+        "depth_inches": 15.748031,
+        "height_inches": 23.622047,
+        "plan_long": 55.11811,
+        "plan_short": 15.748031,
+        "plan_aspect": 3.5,
+        "height_to_width": 0.428571,
+        "height_to_thickness": 1.5,
+        "footprint": 868.001736,
+        "bounds_inches": [
+          0.0,
+          0.0,
+          0.0,
+          55.1181102,
+          15.7480315,
+          23.6220472
+        ],
+        "footprint_share": 0.303573
+      },
+      {
+        "name": "TVStand_OCL_Slides_And_Pins",
+        "persistent_id": 31924,
+        "subject_kind": null,
+        "width_inches": 52.992126,
+        "depth_inches": 13.779528,
+        "height_inches": 3.937008,
+        "plan_long": 52.992126,
+        "plan_short": 13.779528,
+        "plan_aspect": 3.845714,
+        "height_to_width": 0.074294,
+        "height_to_thickness": 0.285714,
+        "footprint": 730.20646,
+        "bounds_inches": [
+          1.4173228,
+          0.7874016,
+          4.3307087,
+          54.4094488,
+          14.5669291,
+          8.2677165
+        ],
+        "footprint_share": 0.255381
+      },
+      {
+        "name": "TVStand_OCL_Details_And_Visual_Reveals",
+        "persistent_id": 32001,
+        "subject_kind": null,
+        "width_inches": 41.889764,
+        "depth_inches": 15.590551,
+        "height_inches": 14.330709,
+        "plan_long": 41.889764,
+        "plan_short": 15.590551,
+        "plan_aspect": 2.686869,
+        "height_to_width": 0.342105,
+        "height_to_thickness": 0.919192,
+        "footprint": 653.084506,
+        "bounds_inches": [
+          12.519685,
+          0.0,
+          0.7086614,
+          54.4094488,
+          15.5905512,
+          15.0393701
+        ],
+        "footprint_share": 0.228408
+      },
+      {
+        "name": "TVStand_OCL_Drawer_Box_Right",
+        "persistent_id": 31919,
+        "subject_kind": null,
+        "width_inches": 19.566929,
+        "depth_inches": 13.779528,
+        "height_inches": 7.834646,
+        "plan_long": 19.566929,
+        "plan_short": 13.779528,
+        "plan_aspect": 1.42,
+        "height_to_width": 0.400402,
+        "height_to_thickness": 0.568571,
+        "footprint": 269.623039,
+        "bounds_inches": [
+          34.3307087,
+          0.7874016,
+          1.2204724,
+          53.8976378,
+          14.5669291,
+          9.0551181
+        ],
+        "footprint_share": 0.094297
+      },
+      {
+        "name": "TVStand_OCL_Drawer_Box_Left",
+        "persistent_id": 31914,
+        "subject_kind": null,
+        "width_inches": 19.566929,
+        "depth_inches": 13.779528,
+        "height_inches": 7.834646,
+        "plan_long": 19.566929,
+        "plan_short": 13.779528,
+        "plan_aspect": 1.42,
+        "height_to_width": 0.400402,
+        "height_to_thickness": 0.568571,
+        "footprint": 269.623039,
+        "bounds_inches": [
+          13.0314961,
+          0.7874016,
+          1.2204724,
+          32.5984252,
+          14.5669291,
+          9.0551181
+        ],
+        "footprint_share": 0.094297
+      }
+    ],
+    "candidate_count": 7,
+    "excluded_container_count": 6,
+    "count_confidence": "legacy_top_level_fallback"
+  },
+  "scale_diagnostics": {
+    "span_inches": [
+      55.11811,
+      16.614173,
+      23.622047
+    ],
+    "span_mm": [
+      1400.0,
+      422.0,
+      600.0
+    ],
+    "largest_span_inches": 55.11811,
+    "warning": ""
+  },
+  "created_at": "2026-12-11T10:00:14Z"
+}

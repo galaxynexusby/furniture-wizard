@@ -1,0 +1,281 @@
+{
+  "ok": true,
+  "views": [
+    {
+      "label": "whole_perspective",
+      "path": "d:/VibeCodingProjects/SketchUp/tv_stand_sketch/ocl_build/managed-evidence/ev_02_mxit5g39_821ee8/geometry-whole-perspective.png",
+      "camera": {
+        "eye": [
+          95.41790088760467,
+          -60.417900887604674,
+          59.312215660693354
+        ],
+        "target": [
+          27.55905511811024,
+          7.440944881889764,
+          11.811023622047244
+        ],
+        "up": [
+          -0.3136775004637546,
+          0.3136775004637546,
+          0.8962214298964417
+        ],
+        "perspective": true,
+        "fov": 40,
+        "height": null,
+        "aspect_ratio": 1.3333333333333333,
+        "fov_is_height": false,
+        "two_point": false,
+        "viewport_pixels": [
+          1505,
+          884
+        ],
+        "ok": true,
+        "display": "surfaces",
+        "bounds_mm": [
+          [
+            0,
+            -22.000000000000004,
+            0
+          ],
+          [
+            1400.0000000000002,
+            400,
+            600
+          ]
+        ],
+        "semantic_id": null,
+        "extent_scope": "recursive Face vertices; excludes MCP ConstructionPoint anchor",
+        "image_pixels": [
+          1600,
+          1200
+        ],
+        "render_backend": "image",
+        "clipping_check": "eight drawable-bound corners fitted to image aspect; inspect image",
+        "projection_verified": true,
+        "external_entities_temporarily_hidden": 3
+      }
+    },
+    {
+      "label": "whole_front",
+      "path": "d:/VibeCodingProjects/SketchUp/tv_stand_sketch/ocl_build/managed-evidence/ev_02_mxit5g39_821ee8/geometry-whole-front.png",
+      "camera": {
+        "eye": [
+          27.55905511811024,
+          -117.0104583898434,
+          11.811023622047244
+        ],
+        "target": [
+          27.55905511811024,
+          7.440944881889764,
+          11.811023622047244
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "perspective": false,
+        "fov": null,
+        "height": 46.299212598425214,
+        "aspect_ratio": 1.3333333333333333,
+        "fov_is_height": false,
+        "two_point": false,
+        "viewport_pixels": [
+          1505,
+          884
+        ],
+        "ok": true,
+        "display": "current",
+        "bounds_mm": [
+          [
+            0,
+            -22.000000000000004,
+            0
+          ],
+          [
+            1400.0000000000002,
+            400,
+            600
+          ]
+        ],
+        "semantic_id": null,
+        "extent_scope": "recursive Face vertices; excludes MCP ConstructionPoint anchor",
+        "image_pixels": [
+          1600,
+          1200
+        ],
+        "render_backend": "image",
+        "clipping_check": "eight drawable-bound corners fitted to image aspect; inspect image",
+        "projection_verified": true,
+        "external_entities_temporarily_hidden": 3
+      }
+    },
+    {
+      "label": "whole_side",
+      "path": "d:/VibeCodingProjects/SketchUp/tv_stand_sketch/ocl_build/managed-evidence/ev_02_mxit5g39_821ee8/geometry-whole-side.png",
+      "camera": {
+        "eye": [
+          152.0104583898434,
+          7.440944881889764,
+          11.811023622047244
+        ],
+        "target": [
+          27.55905511811024,
+          7.440944881889764,
+          11.811023622047244
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "perspective": false,
+        "fov": null,
+        "height": 26.45669291338583,
+        "aspect_ratio": 1.3333333333333333,
+        "fov_is_height": false,
+        "two_point": false,
+        "viewport_pixels": [
+          1505,
+          884
+        ],
+        "ok": true,
+        "display": "current",
+        "bounds_mm": [
+          [
+            0,
+            -22.000000000000004,
+            0
+          ],
+          [
+            1400.0000000000002,
+            400,
+            600
+          ]
+        ],
+        "semantic_id": null,
+        "extent_scope": "recursive Face vertices; excludes MCP ConstructionPoint anchor",
+        "image_pixels": [
+          1600,
+          1200
+        ],
+        "render_backend": "image",
+        "clipping_check": "eight drawable-bound corners fitted to image aspect; inspect image",
+        "projection_verified": true,
+        "external_entities_temporarily_hidden": 3
+      }
+    },
+    {
+      "label": "whole_plan",
+      "path": "d:/VibeCodingProjects/SketchUp/tv_stand_sketch/ocl_build/managed-evidence/ev_02_mxit5g39_821ee8/geometry-whole-plan.png",
+      "camera": {
+        "eye": [
+          27.55905511811024,
+          7.440944881889764,
+          136.2624268937804
+        ],
+        "target": [
+          27.55905511811024,
+          7.440944881889764,
+          11.811023622047244
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "perspective": false,
+        "fov": null,
+        "height": 46.299212598425214,
+        "aspect_ratio": 1.3333333333333333,
+        "fov_is_height": false,
+        "two_point": false,
+        "viewport_pixels": [
+          1505,
+          884
+        ],
+        "ok": true,
+        "display": "current",
+        "bounds_mm": [
+          [
+            0,
+            -22.000000000000004,
+            0
+          ],
+          [
+            1400.0000000000002,
+            400,
+            600
+          ]
+        ],
+        "semantic_id": null,
+        "extent_scope": "recursive Face vertices; excludes MCP ConstructionPoint anchor",
+        "image_pixels": [
+          1600,
+          1200
+        ],
+        "render_backend": "image",
+        "clipping_check": "eight drawable-bound corners fitted to image aspect; inspect image",
+        "projection_verified": true,
+        "external_entities_temporarily_hidden": 3
+      }
+    },
+    {
+      "label": "whole_underside",
+      "path": "d:/VibeCodingProjects/SketchUp/tv_stand_sketch/ocl_build/managed-evidence/ev_02_mxit5g39_821ee8/geometry-whole-underside.png",
+      "camera": {
+        "eye": [
+          107.51815657375981,
+          -72.51815657375981,
+          -40.16239232412498
+        ],
+        "target": [
+          27.55905511811024,
+          7.440944881889764,
+          11.811023622047244
+        ],
+        "up": [
+          0.29530205277576554,
+          -0.29530205277576554,
+          0.9086217008485094
+        ],
+        "perspective": false,
+        "fov": null,
+        "height": 47.76373873805262,
+        "aspect_ratio": 1.3333333333333333,
+        "fov_is_height": false,
+        "two_point": false,
+        "viewport_pixels": [
+          1505,
+          884
+        ],
+        "ok": true,
+        "display": "current",
+        "bounds_mm": [
+          [
+            0,
+            -22.000000000000004,
+            0
+          ],
+          [
+            1400.0000000000002,
+            400,
+            600
+          ]
+        ],
+        "semantic_id": null,
+        "extent_scope": "recursive Face vertices; excludes MCP ConstructionPoint anchor",
+        "image_pixels": [
+          1600,
+          1200
+        ],
+        "render_backend": "image",
+        "clipping_check": "eight drawable-bound corners fitted to image aspect; inspect image",
+        "projection_verified": true,
+        "external_entities_temporarily_hidden": 3
+      }
+    }
+  ],
+  "omitted_closeups": 0
+}
